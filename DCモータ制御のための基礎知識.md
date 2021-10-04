@@ -85,4 +85,15 @@
 
 また、
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=\Omega&space;Js" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\Omega&space;Js" title="\Omega Js" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\Omega&space;Js" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\Omega&space;Js" title="\Omega Js" /></a><br>
+
+はモータ単体では非常に小さく機械系に支配されているため、分離して<br>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=V_e=RI&plus;LIs" target="_blank"><img src="https://latex.codecogs.com/gif.latex?V_e=RI&plus;LIs" title="V_e=RI+LIs" /></a><br>
+
+とおき、この電圧式とトルクの伝達関数は、<br>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=W_t(s)&space;=&space;\frac{k_t}{R&plus;Ls}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?W_t(s)&space;=&space;\frac{k_t}{R&plus;Ls}" title="W_t(s) = \frac{k_t}{R+Ls}" /></a><br>
+
+以上が基本的なモータの方程式である。これらを式をもちいてこのモータシステムでは制御系を組み立てている。
+
