@@ -81,13 +81,11 @@
 
 トルク関係式も変形して、
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{T_L}{s}&space;=&space;(RI&plus;LIs)\frac{k_t}{R&plus;Ls}-\Omega&space;Js" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{T_L}{s}&space;=&space;(RI&plus;LIs)\frac{k_t}{R&plus;Ls}-\Omega&space;Js" title="\frac{T_L}{s} = (RI+LIs)\frac{k_t}{R+Ls}-\Omega Js" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{T_L}{s}&space;=&space;(RI&plus;LIs)\frac{k_t}{R&plus;Ls}-\Omega&space;Js" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{T_L}{s}&space;=&space;(RI&plus;LIs)\frac{k_t}{R&plus;Ls}-\Omega&space;Js" title="\frac{T_L}{s} = (RI+LIs)\frac{k_t}{R+Ls}-\Omega Js" /></a><br>
 
 また、
-
-<a href="https://www.codecogs.com/eqnedit.php?latex=\Omega&space;Js" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\Omega&space;Js" title="\Omega Js" /></a><br>
-
-はモータ単体では非常に小さく機械系に支配されているため、分離して<br>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\Omega&space;Js" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\Omega&space;Js" title="\Omega Js" /></a>
+はモータ単体では非常に小さく機械系に支配されているため、分離する。また、
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=V_e=RI&plus;LIs" target="_blank"><img src="https://latex.codecogs.com/gif.latex?V_e=RI&plus;LIs" title="V_e=RI+LIs" /></a><br>
 
