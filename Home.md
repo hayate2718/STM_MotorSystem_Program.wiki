@@ -1,4 +1,3 @@
-# Welcome to the STM_MotorSystem_Program wiki!
 このモータシステムではモータをどのように制御しているか<br>
 このモータシステムの使用方法<br>
 命令セット<br>
