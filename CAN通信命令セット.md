@@ -16,7 +16,7 @@ IDが小さいほどCANバス上で優先順位が高い。
 ||||
 |0x610|SET_VOLTAGE|float(32bits)|モータ電源電圧（バッテリ電圧）|
 |0x620|SET_PPR|float(32bits)|直行エンコーダの分解能|
-|0x630|SET_KT|float(32bits)|トルク定数,逆起電力定数[1/(rpm/v/60*2*3.141592)]|
+|0x630|SET_KT|float(32bits)|トルク定数,逆起電力定数|
 |0x640|SET_CURRENT_LIMIT|float(32bits)|電流最大値|
 |0x650|SET_ADC_GAIN|float(32bits)|電流センサICのゲイン[V/A]|
 ||||
