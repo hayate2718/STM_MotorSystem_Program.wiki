@@ -12,7 +12,7 @@
 
 # STM32F303K8T6のCubeMXの設定
 PINアサインは[STM_MotorSystem](https://github.com/hayate2718/STM_MotorSystem)を参照
-1. GPIO
+## GPIO
 
 |Pin Name|Signal on Pin|GPIO output level|GPIO mode|GPIO Pull-up/Pull-down|Maximum output speed|Fast Mode|User Label|Modified|
 |----|----|----|----|----|----|----|----|----|
@@ -25,4 +25,65 @@ PINアサインは[STM_MotorSystem](https://github.com/hayate2718/STM_MotorSyste
 |PB1|n/a|n/a|Input mode|Pull up|n/a|n/a|None|check|
 |PB4|n/a|Low|Output mode|No Pull up|Low|n/a|None||
 |PB5|n/a|Low|Output mode|No Pull up|Low|n/a|None||
+
+## NVIC
+defaultでないもののみ書く
+
+|NVIC Interrrupt Table|Enabled|Preemption Priority|Sub Priority|
+|----|----|----|----|
+|CAN RX0 interrupt|check|2|0|
+|CAN RX1 interrupt|check|3|0|
+|TIM1 update and TIM16 interrupts|check|4|0|
+
+## RCC
+HSE:Crystal/Ceramic Resonator
+
+## SYS
+Debug:JTAG(4pin)
+System Wake-up:none
+Timbase Source:SysTick
+
+## ADC2
+1. mode
+
+|INn(n=1,2,3,...)|mode|
+|----|----|
+|IN1|Disable|
+|IN2|IN2 Single-ended|
+|IN3|Disable|
+
+以下default
+2. Configuration
+
+|ADCs_Common_Settings||
+|----|----|
+|Mode|Independent mode|
+|||
+|ADC_Settings||
+|Clock Prescaler|ADC Asynchronous clock mode|
+|Resolution|ADC 12-bit resolution|
+|Data Alignment|Right alignment|
+|Scan Conversion Mode|Disabled|
+|Continuous Conversion Mode|Enabled|
+|Discontinuous Conversion Mode|Disabled|
+|DMA Continuous Requests|Disabled|
+|End Of Conversion Selection|End of single conversion|
+|Overrun behaviour|Overrun data overwritten|
+|Low Power Auto Wait|Disabled|
+|||
+|ADC_Regular_ConversionMode||
+|Enable Reguler Conversions|Enable|
+|Number Of Conversions|1|
+|External Trigger Conversion Source|Regular Conversion launched by software|
+|External Trigger Conversion Edge|None|
+|SequencerNbRanks|1|
+|Rank|1|
+|||
+|ADC_Injected_ConversionMode||
+|Enable Injected Conversions|Disable|
+|||
+|Analog Watchdog n(n=1,2,3,...)|ALL None|
+
+
+
 
