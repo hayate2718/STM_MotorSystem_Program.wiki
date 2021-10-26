@@ -9,7 +9,7 @@ IDが小さいほどCANバス上で優先順位が高い。
 |0x730|SET_VELOCITY_I|float(32bits)|速度制御積分ゲイン|
 |0x740|SET_VELOCITY_D|float(32bits)|速度制御微分ゲイン|
 ||||
-|0x750|SET_TORQUE|float(32bits)|トルク指令値|
+|0x750|SET_TORQUE|float(32bits)|トルク指令値[Nm]|
 |0x760|SET_TORQUE_P|float(32bits)|トルク制御比例ゲイン|
 |0x770|SET_TORQUE_I|float(32bits)|トルク制御積分ゲイン|
 |0x780|SET_TORQUE_D|float(32bits)|トルク制御微分ゲイン|
@@ -20,7 +20,7 @@ IDが小さいほどCANバス上で優先順位が高い。
 |0x640|SET_CURRENT_LIMIT|float(32bits)|電流最大値|
 |0x650|SET_ADC_GAIN|float(32bits)|電流センサICのゲイン[V/A]|
 ||||
-|0x510|SET_COAST|None|モータ端子(ハイインピーダンス)|
+|0x510|SET_COAST|None|モータ端子ハイインピーダンス|
 |0x520|SET_RESET|None|実装予定,A3921のリセット|
 ||||
 |0x410|GET_VELOCITY|float(32bits)|現在の速度取得|
