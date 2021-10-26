@@ -1,6 +1,5 @@
 # STM32F303K8T6のCubeMXの設定
-PINアサインは[STM_MotorSystem](https://github.com/hayate2718/STM_MotorSystem)のReadMeを参照<br>
-未実装機能ペリフェラルあり
+PINアサインは[STM_MotorSystem](https://github.com/hayate2718/STM_MotorSystem)のREADMEを参照<br>
 ## GPIO
 
 |Pin Name|Signal on Pin|GPIO output level|GPIO mode|GPIO Pull-up/Pull-down|Maximum output speed|Fast Mode|User Label|Modified|
