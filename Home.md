@@ -95,6 +95,7 @@ Clock Source : Internal Clock <br>
 2. Configuration
 
 |Counter Settings||
+|----|----|
 |Prescaler|2|
 |Counter Mode|Up|
 |Counter Period|3600|
@@ -138,7 +139,37 @@ Combined Channels : Encoder Mode <br>
 |Input Filter|2|
 
 ## TIM3
+PWM用タイマ
 
+1. Mode
+
+|Clock Source|Internal Clock|
+|----|----|
+|Channel3|PWM Generation CH3|
+
+その他default
+
+2. Configuration
+
+|Couter Settings||
+|----|----|
+|Prescaler|0|
+|Counter Mode|Up|
+|Counter Period|719|
+|Internal Clock Division|No Division|
+|auto-reload preload|Enable|
+|||
+|Trigger Output|ALL default|
+|||
+|Clear Input||
+|Clear Input Source|Disable|
+|||
+|PWM Generation Channel3||
+|Mode|PWM mode 1|
+|Pulse|0|
+|Output Compare Preload|Disable|
+|Fast Mode|Disable|
+|CH Polarity|High|
 
 
 
