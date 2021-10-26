@@ -36,12 +36,12 @@ defaultでないもののみ書く
 |TIM1 update and TIM16 interrupts|check|4|0|
 
 ## RCC
-HSE:Crystal/Ceramic Resonator
+HSE : Crystal/Ceramic Resonator
 
 ## SYS
-Debug:JTAG(4pin) <br>
-System Wake-up:none <br>
-Timbase Source:SysTick <br>
+Debug : JTAG(4pin) <br>
+System Wake-up : none <br>
+Timbase Source : SysTick <br>
 
 ## ADC2
 1. mode
@@ -84,6 +84,60 @@ Timbase Source:SysTick <br>
 |Enable Injected Conversions|Disable|
 |||
 |Analog Watchdog n(n=1,2,3,...)|ALL None|
+
+## TIM1
+制御周期用タイマ
+
+1. Mode
+Clock Source : Internal Clock <br>
+その他default
+
+2. Configuration
+
+|Counter Settings||
+|Prescaler|2|
+|Counter Mode|Up|
+|Counter Period|3600|
+|Internal Clock Division|No Division|
+|Repentition Counter|0|
+|auto-reload preload|Enable|
+|||
+|Trigger Output Parameter|ALL default|
+
+## TIM2
+エンコーダ用タイマ
+
+1. Mode
+Combined Channels : Encoder Mode <br>
+その他default
+
+2. Configuration
+
+|Counter Settings||
+|----|----|
+|Prescaler|0|
+|Counter Mode|Up|
+|Counter Period|4294967295|
+|Internal Clock Division|No Division|
+|auto-reload preload|Enable|
+|||
+|Trigger Output|ALL default|
+|||
+|Encoder||
+|Encoder Mode|Encoder Mode TI1 and TI2|
+|Parameters for Channel1||
+|Polarity|Rising Edge|
+|IC Selection|Direct|
+|Prescaler Division Ratio|No division|
+|Input Filter|2|
+|||
+|Parameters for Channel2||
+|Polarity|Rising Edge|
+|IC Selection|Direct|
+|Prescaler Division Ratio|No division|
+|Input Filter|2|
+
+## TIM3
 
 
 
