@@ -16,7 +16,13 @@ PINアサインは[STM_MotorSystem](https://github.com/hayate2718/STM_MotorSyste
 
 |Pin Name|Signal on Pin|GPIO output level|GPIO mode|GPIO Pull-up/Pull-down|Maximum output speed|Fast Mode|User Label|Modified|
 |----|----|----|----|----|----|----|----|----|
-||||||||||
-||||||||||
-||||||||||
+|PA2|n/a|n/a|Input mode|Pull up|n/a|n/a|None|check|
+|PA3|n/a|n/a|Input mode|Pull up|n/a|n/a|None|check|
+|PA7|n/a|Low|Output mode|No Pull up|Low|n/a|None||
+|PA8|n/a|n/a|Input mode|Pull up|n/a|n/a|None|check|
+|PA9|n/a|n/a|Input mode|Pull up|n/a|n/a|None|check|
+|PA10|n/a|n/a|Input mode|Pull up|n/a|n/a|None|check|
+|PB1|n/a|n/a|Input mode|Pull up|n/a|n/a|None|check|
+|PB4|n/a|Low|Output mode|No Pull up|Low|n/a|None||
+|PB5|n/a|Low|Output mode|No Pull up|Low|n/a|None||
 
