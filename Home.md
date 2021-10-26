@@ -39,9 +39,9 @@ defaultでないもののみ書く
 HSE:Crystal/Ceramic Resonator
 
 ## SYS
-Debug:JTAG(4pin)
-System Wake-up:none
-Timbase Source:SysTick
+Debug:JTAG(4pin) <br>
+System Wake-up:none <br>
+Timbase Source:SysTick <br>
 
 ## ADC2
 1. mode
@@ -53,6 +53,7 @@ Timbase Source:SysTick
 |IN3|Disable|
 
 以下default
+
 2. Configuration
 
 |ADCs_Common_Settings||
