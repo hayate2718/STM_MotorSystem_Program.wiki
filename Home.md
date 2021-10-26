@@ -143,8 +143,9 @@ PWM用タイマ
 
 1. Mode
 
-|Clock Source|Internal Clock|
+|Item||
 |----|----|
+|Clock Source|Internal Clock|
 |Channel3|PWM Generation CH3|
 
 その他default
@@ -171,5 +172,27 @@ PWM用タイマ
 |Fast Mode|Disable|
 |CH Polarity|High|
 
+## CAN
+1. Mode
+Activated : check
 
+2. Configuration
 
+|Bit Timings Parameters||
+|----|----|
+|Prescaler|3|
+|Time Quanta in Bit Segment 1|6 Times|
+|Time Quanta in Bit Segment 2|5 Times|
+|ReSynchronization Jump Width|1 Times|
+|Baud Rate|1000000 bit/s [変更不可]|
+|||
+|Basic Parameters||
+|Time Triggered Communication Mode|Disable|
+|Automatic Bus-Off Management|Enable|
+|Automatic Wake-Up Mode|Enable|
+|Automatic Retransmission|Enable|
+|Receive Fifo Locked Mode|Disable|
+|Transmit Fifo Priority|Disable|
+|||
+|Advanced Parameters||
+|Operating Mode|Normal|
