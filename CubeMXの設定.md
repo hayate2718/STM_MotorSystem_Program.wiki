@@ -61,7 +61,6 @@ Timbase Source : SysTick <br>
 |Low Power Auto Wait|Disabled|
 |||
 |ADC_Regular_ConversionMode||
-|----|----|
 |Enable Reguler Conversions|Enable|
 |Number Of Conversions|1|
 |External Trigger Conversion Source|Regular Conversion launched by software|
