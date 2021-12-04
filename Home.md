@@ -12,3 +12,15 @@ MCUのクロックは12MHzの振動子をPLLで6倍にし、72MHzで動いてい
 4bitsのスライドスイッチを用いて、モータシステムにIDを付与している。詳しくは[CAN通信からの制御](https://github.com/hayate2718/STM_MotorSystem_Program/wiki/CAN%E9%80%9A%E4%BF%A1%E3%81%8B%E3%82%89%E3%81%AE%E5%88%B6%E5%BE%A1)を参照<br>
 ホスト側MCUプログラムについては[STM_MotorController_Program](https://github.com/hayate2718/STM_MotorController_Program)を参考にしてください。<br>
 MCUへの書き込みはSTlinkV3miniを想定しています。他のデバッガだと、ピンの大きさが合わないかも
+
+# デバッグ環境
+|||
+|----|----|
+|ホストMCU|STM32F303ヌクレオボード|
+|CANトランシーバ|MCP2562|
+|エンコーダ|AMT102|
+|データ送信間待ち時間|1 msec|
+|バッテリ|3セルLi-poバッテリ|
+|モータ|タミヤ540ギヤードモータ75:1|
+|モータ定数|データシートに載っていないため計算値|
+|電流センサIC|MLX91221(双方向50A)|
