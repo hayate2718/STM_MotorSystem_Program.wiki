@@ -86,7 +86,7 @@ Clock Source : Internal Clock <br>
 |----|----|
 |Prescaler|2|
 |Counter Mode|Up|
-|Counter Period|3600|
+|Counter Period|3599|
 |Internal Clock Division|No Division|
 |Repentition Counter|0|
 |auto-reload preload|Enable|
