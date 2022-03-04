@@ -30,4 +30,5 @@ MCUへの書き込みはSTlinkV3miniを想定しています。他のデバッ�
 機械式エンコーダによくある、オープンコレクタ、オープンドレインの出力では外部プルアップが必要。
 
 ## 追記
-位置制御については未テストのため、wikiの更新は未定[命令セットのソース](https://github.com/hayate2718/STM_MotorSystem_Program/blob/master/Core/Inc/CAN.hpp)
+位置制御については未テストのため、wikiの更新は未定<br>
+[命令セットのソース](https://github.com/hayate2718/STM_MotorSystem_Program/blob/master/Core/Inc/CAN.hpp)
